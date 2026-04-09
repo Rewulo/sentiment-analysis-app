@@ -1,0 +1,8 @@
+venv/
+backend_venv/
+frontend_venv/
+__pycache__/
+*.pyc
+models/
+data/
+.env
